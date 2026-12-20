@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>AirLink</AssemblyName>
+    <ApplicationIcon>Assets\AirLink.ico</ApplicationIcon>
+    <Product>Air Link</Product>
+    <AssemblyTitle>Air Link</AssemblyTitle>
+    <Description>Air Link · Windows 无线外设监控</Description>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <StartupObject>StarPeripheral.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\AirLink.ico" />
+  </ItemGroup>
+</Project>
